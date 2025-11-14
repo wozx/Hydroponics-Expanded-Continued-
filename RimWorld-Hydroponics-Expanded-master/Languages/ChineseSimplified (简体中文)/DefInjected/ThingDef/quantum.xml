@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: Quantum Hydroponics Bay -->
+  <HE_Quantum_Hydroponics.label>量子水栽培植物盆</HE_Quantum_Hydroponics.label>
+  <!-- EN: An artificial nutrient bath that allows very dense crop growths in growth bays underneath. The nutrient pumps must work continuously; the plants will die if power is cut. Includes its own internal light source, but the internal ventilation system is not temperature controlled.\n(Hydroponics Expanded) -->
+  <HE_Quantum_Hydroponics.description>一种人造营养液栽培系统，可在种植槽内实现作物的高密度培育。营养泵须持续运转，电力中断将导致植株枯萎死亡。系统配备内置光源，但内部通风系统不具备温控功能。占用面积更大，可培育更多作物。</HE_Quantum_Hydroponics.description>
+  
+</LanguageData>

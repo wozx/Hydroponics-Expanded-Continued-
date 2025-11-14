@@ -1,0 +1,16 @@
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Assemblies\net48\HydroponicsExpanded.dll
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Assemblies\net48\HydroponicsExpanded.pdb
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.csproj.AssemblyReference.cache
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.GeneratedMSBuildEditorConfig.editorconfig
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.csproj.CoreCompileInputs.cache
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\Hydropon.6BCB42E3.Up2Date
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.dll
+D:\Codes\rimworld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.pdb
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Assemblies\net48\HydroponicsExpanded.dll
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Assemblies\net48\HydroponicsExpanded.pdb
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.csproj.AssemblyReference.cache
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.GeneratedMSBuildEditorConfig.editorconfig
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.csproj.CoreCompileInputs.cache
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\Hydropon.6BCB42E3.Up2Date
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.dll
+E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Source\HydroponicsExpanded\obj\Debug\net48\HydroponicsExpanded.pdb

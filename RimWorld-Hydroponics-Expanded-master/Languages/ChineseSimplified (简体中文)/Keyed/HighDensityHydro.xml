@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+    <!-- EN: Waiting for more plants to be sown. -->
+  <HydroponicsExpanded.SowingStage>等待所有植物播种完成。</HydroponicsExpanded.SowingStage>
+    <!-- EN: Growing all plants to maturity now. -->
+  <HydroponicsExpanded.GrowStage>等待所有植物成长完成。</HydroponicsExpanded.GrowStage>
+    <!-- EN: Waiting for all plants to be harvested. -->
+  <HydroponicsExpanded.HarvestStage>等待所有植物收获完成。</HydroponicsExpanded.HarvestStage>
+    <!-- EN: Occupied Plant Bays -->
+  <HydroponicsExpanded.OccupiedBays>空间占用</HydroponicsExpanded.OccupiedBays>
+    <!-- EN: Growth -->
+  <HydroponicsExpanded.Growth>成长值</HydroponicsExpanded.Growth>
+    <!-- EN: resting -->
+  <HydroponicsExpanded.Resting>休眠中</HydroponicsExpanded.Resting>
+</LanguageData>

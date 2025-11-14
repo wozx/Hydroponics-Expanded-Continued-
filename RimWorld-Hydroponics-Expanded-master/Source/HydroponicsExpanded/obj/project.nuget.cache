@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "7YvCuXUNh24=",
+  "success": true,
+  "projectFilePath": "D:\\Codes\\rimworld\\RimWorld-Hydroponics-Expanded-master\\Source\\HydroponicsExpanded\\HydroponicsExpanded.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Administrator\\.nuget\\packages\\krafs.rimworld.ref\\1.6.4633\\krafs.rimworld.ref.1.6.4633.nupkg.sha512",
+    "C:\\Users\\Administrator\\.nuget\\packages\\lib.harmony\\2.4.1\\lib.harmony.2.4.1.nupkg.sha512"
+  ],
+  "logs": []
+}

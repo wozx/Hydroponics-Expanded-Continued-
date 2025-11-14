@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<LanguageData>
+  
+  <!-- EN: high-density hydroponics -->
+  <HE_HighDensityHydroponics.label>高密度水栽培技术</HE_HighDensityHydroponics.label>
+  <!-- EN: This research venture focuses on the development of "High Density Hydroponics," an advanced agricultural technology characterized by accelerated crop growth and the ability to thrive within extremely limited spaces. The implementation of "Maxi-Growth Matrices" powered by nanites will enable rapid and efficient plant cultivation. However, it should be noted that the adoption of this technology will necessitate a substantial increase in power consumption. Upon successful completion of this research, colonies will have access to highly productive hydroponic systems, yielding faster and more abundant harvests despite spatial constraints.\n(Hydroponics Expanded) -->
+  <HE_HighDensityHydroponics.description>这项研究开发高密度水培技术，利用纳米材料加速植物生长，适合空间有限的种植环境，但能耗较高。成功后，可大幅提升作物产量。</HE_HighDensityHydroponics.description>
+
+  
+  <!-- EN: ultra-density hydroponics -->
+  <HE_UltraDensityHydroponics.label>超高密度水栽培技术</HE_UltraDensityHydroponics.label>
+  <!-- EN: This research delves deeper into the realm of cutting-edge agricultural technology. This system utilizes robust materials and more intricate components to further enhance plant growth. While consuming a considerable amount of power, it brings crop cultivation remarkably close to the level of Archotech growth technology. With its unparalleled efficiency and ability to thrive within extremely confined spaces, colonies can anticipate a near-Archotech level of agricultural output, revolutionizing the future of sustainable food production. Glitterworld companies use millions of hydroponics like this to feed the entire planet using just 0.01% of the land-use.\n(Hydroponics Expanded) -->
+  <HE_UltraDensityHydroponics.description>这项研究聚焦先进农业技术，采用耐用材料和精密结构优化植物生长效率。虽然能耗较高，但能接近顶级种植技术的效果。凭借出色的能效和空间利用率，该系统可在有限空间实现高产，推动可持续农业发展。例如，某企业使用数百万套此类水培系统，仅需0.01%的土地即可满足全球粮食需求。</HE_UltraDensityHydroponics.description>
+
+  
+</LanguageData>

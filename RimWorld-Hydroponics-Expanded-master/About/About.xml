@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <packageId>ER.HydroponicsExpandedContinued</packageId>
+    <name>Hydroponics Expanded (Continued)</name>
+    <author>ER</author>
+    <description>这是一个1.6更新。你可以在这里找到原MOD: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3005196131]链接[/url]
+
+本模块提供简洁却功能强大的水培系统，可将植物种植于地下，但需耗费昂贵组件、大量电力并进行相关研究。
+此模组是《环世界》（RimWorld）中相对未做改动的 “水培盆”（Hydroponics Basin）的扩展版本。
+与《环世界》社区中的大多数模组相比，本模组的功能可能略显 “失衡”（ overpowered，指效果过强），但我已尽最大努力，在资源消耗和能源使用两方面都设定了较高成本，以实现平衡。
+
+[h1]功能特点[/h1]
+	紧凑型水培系统：可在狭小空间内种植大量植物。
+	平衡的制作配方：极高的种植密度对应着极高的能源消耗与配方材料要求。
+	操作简便：与传统水培系统相比，操作方式基本无变化。
+	
+[h1]兼容性说明[/h1]
+	添加了自定义作物的模组可能存在兼容问题 —— 尤其是包含自定义生长机制的作物模组。可收获类植物（如 “神酒花” Ambrosia）设有特殊交互机制，仅允许单次收获（而非多次收获）。而本水培系统的代码逻辑并不支持多季收获型植物。因此，这类特殊作物在 “水培扩展模组” 新增的培养盆中，可能无法正常生长或只能单次收获。
+	
+若你发现某些作物无法正常种植，欢迎提供详细信息，我会尝试制作修复补丁；即便最终只能实现 “阻止该作物被种植到本水培系统中” 这样的基础效果（毕竟我能做的也有限），我也会尽力处理。
+
+新手修复，已内置汉化
+
+
+
+
+This is a 1.6 update. You can find the original MOD here:  [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3005196131]链接[/url]
+
+Provides simple but powerful hydroponics that store plants underground at the cost of expensive components, lots of power, and research.
+
+This mod is an expansion of the relatively unchanged Hydroponics Basin for RimWorld.
+
+Compared to most mods in the RimWorld community, this may be somewhat overpowered, but I did my best to make it expensive both in resources & power usage.
+
+[h1]Features[/h1]
+	Compact Hydroponics for growing many plants in a small space.
+	Balanced recipes with absurd power/recipe requirements for absurd density.
+	Simple usage with relatively no changes compared to traditional Hydroponics.
+	Strong compatibility with no changes to Vanilla RimWorld.
+
+[h1]Compatibility[/h1]
+	Mods with custom crops may have compatibility issues — especially those featuring custom growth mechanics. Harvestable plants (such as "Ambrosia") come with special interaction mechanisms that only allow a single harvest (rather than multiple harvests). However, the code logic of this hydroponic system does not support multi-harvest plants. Therefore, such special crops may not grow properly in the newly added planters of the "Hydroponic Expansion Mod".
+
+Feel free to provide details on what crops fail to grow properly, and I can provide patches, even if it's simply preventing the crop from being sown in the hydroponics in the first place (there is only so much I can do, after all).
+	</description>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modVersion>0.3.5</modVersion>
+    <url>https://github.com/Xevion/RimWorld-Hydroponics-Expanded</url>
+	
+	<loadAfter>
+		<li>brrainz.harmony</li>
+	</loadAfter>
+	<modDependencies>
+		<li>
+			<packageId>brrainz.harmony</packageId>
+			<displayName>Harmony</displayName>
+			<steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+			<downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+		</li>
+	</modDependencies>
+</ModMetaData>

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>HydroponicsExpanded</id>
+    <version>1.0.0</version>
+    <authors>HydroponicsExpanded</authors>
+    <description>Package Description</description>
+    <repository type="git" />
+    <dependencies>
+      <group targetFramework=".NETFramework4.8">
+        <dependency id="Krafs.Rimworld.Ref" version="1.6.4633" exclude="Build,Analyzers" />
+        <dependency id="Lib.Harmony" version="2.4.1" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+    <frameworkAssemblies>
+      <frameworkAssembly assemblyName="System.IO.Compression" targetFramework=".NETFramework4.8" />
+      <frameworkAssembly assemblyName="System.Net.Http" targetFramework=".NETFramework4.8" />
+      <frameworkAssembly assemblyName="System.Runtime" targetFramework=".NETFramework4.8" />
+    </frameworkAssemblies>
+  </metadata>
+  <files>
+    <file src="E:\Code\C#\RimWorld\RimWorld-Hydroponics-Expanded-master\Assemblies\net48\HydroponicsExpanded.dll" target="lib\net48\HydroponicsExpanded.dll" />
+  </files>
+</package>
